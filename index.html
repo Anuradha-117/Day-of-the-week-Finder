@@ -5,32 +5,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Day of the Week Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body>
-
-    <div class="main-box">
-        <h1>Day Finder</h1>
-        <p>Enter a date to calculate the day.</p>
-
-        <label>Day:</label>
-        <input type="text" id="day" placeholder="DD">
-
-        <label>Month:</label>
-        <input type="text" id="month" placeholder="MM">
-
-        <label>Year:</label>
-        <input type="text" id="year" placeholder="YYYY">
-
-        <br><br>
-
-        <button onclick="findDay()">Find Day</button>
-
-        <h2 id="answer"></h2>
+<body class="bg-light d-flex align-items-center justify-content-center vh-100">
+    <div class="card shadow p-4" style="max-width: 400px; width: 100%;">
+        <div class="card-body text-center">
+            <h1 class="card-title mb-4">📅 Day Finder</h1>
+            <p class="text-secondary">Enter a date to calculate the day.</p>
+            <div class="mb-3 text-start">
+                <label class="form-label fw-bold">Day:</label>
+                <input type="number" id="day" class="form-control" placeholder="DD">
+            </div>
+            <div class="mb-3 text-start">
+                <label class="form-label fw-bold">Month:</label>
+                <input type="number" id="month" class="form-control" placeholder="MM">
+            </div>
+            <div class="mb-3 text-start">
+                <label class="form-label fw-bold">Year:</label>
+                <input type="number" id="year" class="form-control" placeholder="YYYY">
+            </div>
+            <button onclick="findDay()" class="btn btn-primary w-100 py-2 mt-2">Find Day</button>
+            <h3 id="answer" class="mt-4 text-primary fw-bold"></h3>
+        </div>
     </div>
-
     <script src="assets/js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 
 </body>
 
